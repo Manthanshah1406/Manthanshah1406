@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Manthan Shah</h1>
 
 <p align="center">
-  Backend & Full-Stack Developer · JavaScript · Node.js
+  Backend & MERN/Full-Stack Developer · JavaScript · Node.js
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ My core interest lies in designing APIs, working with databases, and understandi
 - Building with **JavaScript, Node.js and Express**
 - Exploring **React** for full-stack development
 - Working with **PostgreSQL, MongoDB and Redis**
-- Learning **Docker and Apache Kafka**
+- Learning **Docker and Apache Kafka and AWS**
 - Strengthening knowledge in **DSA, SQL, DBMS and Core CS Fundamentals**
 
 ---
@@ -63,6 +63,7 @@ My core interest lies in designing APIs, working with databases, and understandi
 - Backend Architecture & System Design
 - REST API Design & Best Practices
 - PostgreSQL & Redis
+- AWS
 - Docker
 - Apache Kafka
 - Scalable Backend Applications
